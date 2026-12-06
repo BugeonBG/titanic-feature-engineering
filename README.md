@@ -9,7 +9,7 @@ Titanic 생존 예측 데이터로 결측치 처리, 인코딩, 스케일링, �
 데이터는 노트북에서 URL로 바로 불러옵니다 (Kaggle Titanic train.csv, 891행).
 
 ## 사용 라이브러리
-pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost, lightgbm
+pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost, lightgbm, shap, flaml
 
 ## 실험 구성
 | 실험 | 결측치 처리 | 인코딩 | 스케일링 | Feature Selection |
@@ -20,3 +20,5 @@ pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost, lightgbm
 | Exp-3 | Most Frequent | One-Hot | Robust | O (Top 10) |
 
 모델: Logistic Regression, Random Forest, XGBoost, LightGBM
+
+추가: Pipeline, GridSearchCV, SHAP, AutoML(FLAML) 비교, Feature Importance 시각화
